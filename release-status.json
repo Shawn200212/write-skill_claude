@@ -1,9 +1,9 @@
 {
-  "checked_on": "2026-11-12",
+  "checked_on": "2026-11-22",
   "platform": "claude",
   "core": "write-skill_claude-core",
-  "behavior_scope": "Blind writing audit (seven rounds; three judges and a fact check per draft; the final paper and statement trials met every pre-set criterion; 2026-11-11 to 2026-11-12); no native Claude model or live application certification",
+  "behavior_scope": "Blind writing audit (nine rounds, 2026-11-11 to 2026-11-22; three judges and a fact check per draft; write-skill 1.2.0 missed one pre-set criterion in round 8 and met every one in round 9, on a statement outside the 16 coded to build it); no native Claude model or live application certification",
   "source_sha256": {
-    "write-skill": "0054fad3696b42b88c7002bd32e47e62d6cd16bc4a9cadbcc79d79e884cd96d2"
+    "write-skill": "f92b541a0d83aab2577be7b41c8214539adbdb5804a2f3c843033aef9d377d20"
   }
 }
