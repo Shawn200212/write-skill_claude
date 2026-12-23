@@ -1,9 +1,0 @@
-{
-  "checked_on": "2026-11-28",
-  "platform": "claude",
-  "core": "write-skill_claude-core",
-  "behavior_scope": "Skill validator, package audit and isolated installation; the change since 1.1.0 is one routing boundary in the body (Unreadable gameplay design goes to unreadable-play-director); no native Claude model, live editor or engine certification",
-  "source_sha256": {
-    "write-skill": "fd06e48ff522e560a1f212a4a51a5c0e5a6fadbf4781f5856a9e3b3f44b95f7d"
-  }
-}
